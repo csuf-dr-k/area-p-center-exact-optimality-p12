@@ -1,0 +1,18 @@
+# Provenance
+
+- Original project: `Research/ExactOptimalityP12` in the authors' private Lean workspace.
+- Formalization: 2026-12-11 to 2026-12-23. First complete verification of `P12.p12_claims`: 2026-12-23
+  14:54:00 UTC, taken from the project's verification journal (local system clock).
+- The files under `cert/` are byte-for-byte the verified sources. `provenance/P12Cert_MANIFEST.sha256` lists their
+  SHA-256 values. The SHA-256 of that manifest is
+  `93ad61552e51ad8365370a22d04e860d23ac1eb37d997b8ce39404b71ec0d3c3`.
+- `lake-manifest.json` pins the dependency revisions used for the verification; only the package name was changed.
+  `lakefile.toml` was written for this repository.
+- The logs in `verification/` are unmodified. Paths in them refer to the original workspace, where `Final.lean` is
+  `Research/ExactOptimalityP12/cert/P12Cert/Final.lean`.
+- The documentation, `verify.sh` and `scripts/Audit.lean` were written for this repository.
+
+The complete research history is kept separately and privately. Git timestamps alone are not proof of
+priority.
+
+Clean-room verification: **pending**. No versioned release or DOI has been issued.

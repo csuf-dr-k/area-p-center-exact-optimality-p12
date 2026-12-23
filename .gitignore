@@ -1,0 +1,12 @@
+# Lean build artifacts and caches
+/.lake/
+*.olean
+*.ilean
+*.olean.server
+*.olean.private
+
+# Output of verify.sh
+/verification-run/
+
+__pycache__/
+*.pyc

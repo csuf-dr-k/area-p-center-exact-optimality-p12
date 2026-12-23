@@ -1,0 +1,51 @@
+# command: nice -n 19 lake env lean <scratch>/P12Raw.lean (source = deliverables/P12Raw.lean.txt), from the MathResearch root, 2026-12-23 15:01:47-15:02:09 UTC, exit 0, wall 22.1 s, max RSS 7158432 kB
+p12_claims : (∃! z : Fin 45 → ℝ, z ∈ Bx ∧ sysR z = 0) ∧
+  (20227588920818008037 / 10 ^ 20 < R12 ∧ R12 < 20227588920818008038 / 10 ^ 20) ∧
+    (∃ (F : Fin 12 → Pt), (∀ (i : Fin 12), F i ∈ Q) ∧ Cover Q F R12) ∧
+      (∀ (F : Fin 12 → Pt) (r : ℝ), Cover Q F r → R12 ≤ r) ∧
+        rho 12 Q = R12 ∧
+          IsLeast {r : ℝ | ∃ (F : Fin 12 → Pt), Cover Q F r} R12 ∧
+            (∀ (V : Finset Pt), (∀ v ∈ V, v ∈ Q) → rho 12 ↑V < R12) ∧
+              ∀ (V : Finset Pt), (∀ v ∈ V, v ∈ Q) → rho 12 ↑V < rho 12 Q
+p12_main : (rho 12 Q = R12 ∧
+    IsLeast {r : ℝ | ∃ (F : Fin 12 → Pt), Cover Q F r} R12 ∧
+      ∀ (V : Finset Pt), (∀ v ∈ V, v ∈ Q) → rho 12 ↑V < rho 12 Q) ∧
+  FarField
+lowerBound : LowerBound
+farFieldO : FarFieldO
+def P12.Cover : {p : ℕ} → Set Pt → (Fin p → Pt) → ℝ → Prop :=
+fun {p : ℕ} (S : Set Pt) (F : Fin p → Pt) (r : ℝ) => 0 ≤ r ∧ ∀ v ∈ S, ∃ (i : Fin p), sqd v (F i) ≤ r ^ 2
+def P12.Feas : ℕ → Set Pt → Set ℝ :=
+fun (p : ℕ) (S : Set Pt) => {r : ℝ | ∃ (F : Fin p → Pt), (∀ (i : Fin p), F i ∈ Q) ∧ Cover S F r}
+def P12.rho : ℕ → Set Pt → ℝ :=
+fun (p : ℕ) (S : Set Pt) => sInf (Feas p S)
+def P12.Q : Set Pt :=
+{x : Pt | 0 ≤ x.1 ∧ x.1 ≤ 1 ∧ 0 ≤ x.2 ∧ x.2 ≤ 1}
+def P12.sqd : Pt → Pt → ℝ :=
+fun (u v : Pt) => (u.1 - v.1) ^ 2 + (u.2 - v.2) ^ 2
+def P12.LowerBound : Prop :=
+∀ (F : Fin 12 → Pt) (r : ℝ), Cover Q F r → R12 ≤ r
+def P12.FarFieldO : Prop :=
+∀ (r : ℝ) (G : Fin 12 → Pt),
+  LCover r G → r < R12 → (G 10).2 ≤ (G 10).1 → (G 10).1 + (G 10).2 ≤ 1 → sqd (G 11) ctr ≤ sqd (G 10) ctr → NGoal G
+def P12.NGoal : (Fin 12 → Pt) → Prop :=
+fun (G : Fin 12 → Pt) =>
+  ∃ (t : Fin 8) (π : Fin 12 → Fin 12), Function.Surjective π ∧ (fun (i : Fin 12) => P12.symm t (G (π i))) ∈ NB
+'P12.p12_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.p12_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.farFieldO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.sk_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.sk_root_ok' depends on axioms: [propext, Classical.choice]
+'P12.C0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.R12_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.N1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.S1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.L_of_FFO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.FFO_of_goodN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.main_of_goodN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.main_of_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.leaf_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P12.runN_root' depends on axioms: [propext, Classical.choice, Quot.sound]

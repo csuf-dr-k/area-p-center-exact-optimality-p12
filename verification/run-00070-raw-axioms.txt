@@ -1,0 +1,1 @@
+'P12.p12_main' depends on axioms: [propext, Classical.choice, Quot.sound]
