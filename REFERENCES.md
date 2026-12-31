@@ -11,6 +11,12 @@ Copies of these publications are not required for Lean verification.
   Location Science, 4(1-2), 69-82.
   https://doi.org/10.1016/S0966-8349(96)00012-5
 
+- Kalczynski, P., Drezner, Z., and Brimberg, J. (2026).
+  Exact Optimality and Finite Attainment of the Planar p-Center
+  Problem in the Unit Square for p <= 10.
+  arXiv:2612.20036v1.
+  https://doi.org/10.48550/arXiv.2612.20036
+
 ## Circle covering
 
 - Tarnai, T., and Gaspar, Z. (1995).

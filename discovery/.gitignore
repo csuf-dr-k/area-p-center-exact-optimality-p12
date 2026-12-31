@@ -1,0 +1,5 @@
+# Output of the certificate programs (see ../REGENERATION.md)
+/loc12m
+/runs/reproduce/
+/runs/eng12/prod/*
+!/runs/eng12/prod/mfix/

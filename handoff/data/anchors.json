@@ -1,0 +1,48 @@
+{
+  "denominator": 10000,
+  "integer_coordinates": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      10000
+    ],
+    [
+      10000,
+      0
+    ],
+    [
+      10000,
+      10000
+    ],
+    [
+      5805,
+      10000
+    ],
+    [
+      4195,
+      0
+    ],
+    [
+      10000,
+      5805
+    ],
+    [
+      6483,
+      3517
+    ],
+    [
+      0,
+      4195
+    ],
+    [
+      3517,
+      6483
+    ]
+  ],
+  "min_squared_distance": "2199289/12500000",
+  "conditional_radius_upper": "10113794460409004019/50000000000000000000",
+  "exact_check": "min_squared_distance > 4*U^2; conditional on candidate radius <= U; no optimality claim"
+}

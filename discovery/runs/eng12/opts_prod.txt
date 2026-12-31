@@ -1,0 +1,1 @@
+mwrfix k4 tsplit msplit=4 ord=1 tiplean regpad regq mwrrlo=0.18274 tipdrop=4 altsep=16 tipbest=2 mwralt=3 safe nostress nolag nor accfile=runs/acc/acc12.txt dfsdepth=200

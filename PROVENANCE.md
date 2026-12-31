@@ -15,4 +15,23 @@
 The complete research history is kept separately and privately. Git timestamps alone are not proof of
 priority.
 
-Clean-room verification: **pending**. No versioned release or DOI has been issued.
+# Publication provenance
+
+## Replication
+
+On December 31, 2026 the researcher, Pawel Kalczynski, reported that the replicability of the exact proof for
+p = 12 is confirmed. This entry records that report. The logs of that run are not included here.
+The records in `verification/` remain the evidence of the original verification.
+Replication is not an independent human review of the mathematics.
+
+## Publication changes
+
+Baseline commit before the publication changes: `486247e1c52cc1e2978e9da8babca0586a85416d`
+
+On December 31, 2026, `README.md` was rewritten in the format of the p <= 10 repositories, and `CITATION.cff`,
+`REFERENCES.md` and this file were updated. The programs and data that generated the certificates were added;
+`REGENERATION.md` describes them, the changes made to four of them, and the tests. The `PUBLICATION_SHA256SUMS` entries
+were refreshed. The Lean library, dependency pins, verification scripts, research report and verification records are
+unchanged from the baseline commit.
+
+Git timestamps alone are not proof of public priority.
