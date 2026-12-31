@@ -34,4 +34,7 @@ On December 31, 2026, `README.md` was rewritten in the format of the p <= 10 rep
 were refreshed. The Lean library, dependency pins, verification scripts, research report and verification records are
 unchanged from the baseline commit.
 
+After the release, the DOI was added to `README.md`, `CITATION.cff` and this file, and
+their `PUBLICATION_SHA256SUMS` entries were refreshed. Release `v1.0.0`: commit `cc26e1f9d213d02320577efa6efeb47b737a0b7d`, DOI 10.5281/zenodo.25836245.
+
 Git timestamps alone are not proof of public priority.

@@ -333,7 +333,17 @@ California State University-Fullerton, Fullerton, CA 92834, USA;
 Jack Brimberg — Dept. of Mathematics & Computer Science,
 Royal Military College of Canada, Kingston, ON, Canada.
 
-Please use [CITATION.cff](CITATION.cff) to cite this repository.
+Please cite the archived proof when using these results:
+
+- **Proof archive:** Version 1.0.0, [DOI: 10.5281/zenodo.25836245](https://doi.org/10.5281/zenodo.25836245),
+  corresponding to Git commit `cc26e1f9d213d02320577efa6efeb47b737a0b7d` and tag `v1.0.0`.
+- **Related research note for p &le; 10:** Kalczynski, P., Drezner, Z., and Brimberg, J. (2026).
+  *Exact Optimality and Finite Attainment of the Planar p-Center Problem in the Unit Square for p &le; 10*.
+  arXiv:2612.20036v1. [DOI: 10.48550/arXiv.2612.20036](https://doi.org/10.48550/arXiv.2612.20036).
+
+[CITATION.cff](CITATION.cff) supplies citation metadata for the archived software.
+The current branch contains post-release citation documentation; the original
+release and its archived proof files remain unchanged.
 Original software and formal proof sources are licensed under
 [Apache-2.0](LICENSE); original mathematical documentation under
 [CC BY 4.0](LICENSE-DOCS), subject to the scope and third-party exclusions

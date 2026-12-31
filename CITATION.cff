@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this repository and the associated research note when using these results."
+message: "Please cite the version-specific Zenodo proof archive when using these results."
 title: "Exact Global Optimality and Finite Nonattainment for p = 12"
 type: software
 license: Apache-2.0
@@ -24,3 +24,6 @@ keywords:
   - finite nonattainment
   - formal verification
   - Lean
+version: 1.0.0
+date-released: '2026-12-31'
+doi: 10.5281/zenodo.25836245
