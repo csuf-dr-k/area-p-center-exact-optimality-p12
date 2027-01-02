@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the version-specific Zenodo proof archive when using these results."
+message: "Please cite the research note and the version-specific Zenodo proof archive when using these results."
 title: "Exact Global Optimality and Finite Nonattainment for p = 12"
 type: software
 license: Apache-2.0
@@ -27,3 +27,26 @@ keywords:
 version: 1.0.0
 date-released: '2026-12-31'
 doi: 10.5281/zenodo.25836245
+preferred-citation:
+  type: article
+  title: "Exact Optimality and Finite Nonattainment of the Planar p-Center Problem in the Unit Square for p = 11, 12, 13"
+  authors:
+    - family-names: Kalczynski
+      given-names: Pawel
+      affiliation: "College of Business and Economics, California State University-Fullerton, Fullerton, CA 92834, USA"
+      email: pkalczynski@fullerton.edu
+    - family-names: Drezner
+      given-names: Zvi
+      affiliation: "College of Business and Economics, California State University-Fullerton, Fullerton, CA 92834, USA"
+      email: zdrezner@fullerton.edu
+    - family-names: Brimberg
+      given-names: Jack
+      affiliation: "Dept. of Mathematics & Computer Science, Royal Military College of Canada, Kingston, ON, Canada"
+      email: Jack.Brimberg@rmc.ca
+  journal: ProofForum
+  year: 2027
+  url: "https://www.proofforum.org/abs/PF:2027.000072/v1"
+  identifiers:
+    - type: other
+      value: "PF:2027.000072"
+      description: "ProofForum identifier, version 1"
